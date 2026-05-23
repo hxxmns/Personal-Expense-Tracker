@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.example.expensetracker.controllers.expensesController"
+            style="-fx-background-color: #f4f6f9;">
+
+    <!-- TOP BAR -->
+    <top>
+        <HBox spacing="10"
+              style="-fx-background-color: #2a5298; -fx-padding: 15;"
+              alignment="CENTER_LEFT">
+
+            <Label text="Expense Dashboard"
+                   style="-fx-text-fill: white; -fx-font-size: 16px; -fx-font-weight: bold;" />
+        </HBox>
+    </top>
+
+    <!-- CENTER -->
+    <center>
+        <VBox spacing="15" style="-fx-padding: 20;">
+
+            <HBox spacing="10">
+
+                <TextField fx:id="expenseNameField" promptText="Expense Name" />
+                <TextField fx:id="amountField" promptText="Amount" />
+
+                <Button text="Add Expense"
+                        onAction="#handleAddExpense"/>
+            </HBox>
+
+            <TableView fx:id="expenseTable">
+
+                <columns>
+                    <TableColumn fx:id="idColumn" text="ID"/>
+                    <TableColumn fx:id="nameColumn" text="Name"/>
+                    <TableColumn fx:id="amountColumn" text="Amount"/>
+                </columns>
+
+            </TableView>
+
+        </VBox>
+    </center>
+
+</BorderPane>

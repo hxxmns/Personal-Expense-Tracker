@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<StackPane xmlns:fx="http://javafx.com/fxml"
+           fx:controller="com.example.expensetracker.controllers.loginController"
+           style="-fx-background-color: linear-gradient(to bottom right, #1e3c72, #2a5298);">
+
+    <!-- LOGIN CARD -->
+    <VBox alignment="CENTER"
+          spacing="18"
+          maxWidth="360"
+          style="-fx-background-color: white; -fx-background-radius: 16; -fx-padding: 30;">
+
+        <!-- Title -->
+        <VBox alignment="CENTER" spacing="5">
+            <Label text="Expense Tracker"
+                   style="-fx-font-size: 22px; -fx-font-weight: bold;" />
+
+            <Label text="Sign in to continue"
+                   style="-fx-text-fill: #777; -fx-font-size: 12px;" />
+        </VBox>
+
+        <!-- Form -->
+        <VBox spacing="12">
+
+            <TextField fx:id="emailField"
+                       promptText="Email"
+                       style="-fx-background-radius: 8; -fx-padding: 10;" />
+
+            <PasswordField fx:id="passwordField"
+                           promptText="Password"
+                           style="-fx-background-radius: 8; -fx-padding: 10;" />
+        </VBox>
+
+        <!-- Buttons -->
+        <VBox spacing="10">
+
+            <Button text="Login"
+                    onAction="#handleLogin"
+                    maxWidth="Infinity"
+                    style="-fx-background-color: #2a5298; -fx-text-fill: white; -fx-background-radius: 8; -fx-padding: 10;" />
+
+            <Button text="Create Account"
+                    onAction="#handleRegister"
+                    maxWidth="Infinity"
+                    style="-fx-background-color: transparent; -fx-border-color: #2a5298; -fx-text-fill: #2a5298; -fx-background-radius: 8; -fx-padding: 10;" />
+        </VBox>
+
+    </VBox>
+
+</StackPane>
